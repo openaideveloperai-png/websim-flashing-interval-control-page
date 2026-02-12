@@ -1,0 +1,71 @@
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+}
+
+:root.dark {
+  --bg: #111111;
+  --fg: #f7f7f7;
+}
+
+html,body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  transition: background 180ms linear, color 180ms linear;
+}
+
+main {
+  width: 100%;
+  max-width: 640px;
+  padding: 18px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+input[type="number"] {
+  width: 100px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #222;
+  color: #fff;
+  font-weight: 600;
+  min-width: 64px;
+  height: 44px;
+}
+
+button:disabled {
+  opacity: 0.45;
+  filter: grayscale(40%);
+}
+
+.notice {
+  font-size: 13px;
+  color: #d44444;
+  margin-top: 6px;
+}
